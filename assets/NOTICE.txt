@@ -1,0 +1,4 @@
+Typography follows https://www.7919.net/index.html#stock
+Space Grotesk and JetBrains Mono are distributed under the SIL Open Font License 1.1.
+Font binaries downloaded from the reference site on 2026-11-22. Original license notices are included alongside them.
+Chinese glyphs use the visitor system fonts, as on the reference site: PingFang SC, Microsoft YaHei, Noto Sans CJK SC, and related fallbacks.
